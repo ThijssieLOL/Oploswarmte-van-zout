@@ -1,0 +1,7 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Alleen lokaal
+IP2-Oploswarmte.code-workspace
